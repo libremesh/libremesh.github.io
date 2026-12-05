@@ -50,7 +50,7 @@ features:
 |              |                   |                            |                                       |
 | -------------| ----------------- | -------------------------- | ------------------------------------- |
 | AlterMundi   | Argentina         | https://altermundi.net     | ![AlterMundi](/altermundi_logo.png)   |
-| Coolab       | Brasil            | https://wiki.coolab.org    | ![Coolab](/coolab_logo.png)       |
+| Coolab       | Brasil            | https://coolab.org         | ![Coolab](/coolab_logo.png)           |
 | FreiFunk     | Germany           | https://freifunk.net       | ![FreiFunk](/freifunk_logo.png)       |
 | FunkFeuer    | Austria           | https://funkfeuer.at       | ![FunkFeuer](/funkfeuer_logo.png)     |
 | Guifi        | Iberian peninsula | https://guifi.net          | ![Guifi](/guifi_logo.png)             |
